@@ -1,0 +1,6 @@
+{
+  "name": "APERTURE Institute",
+  "description": "APERTURE Institute offers purposeful online learning in English, examination preparation, and professional communication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

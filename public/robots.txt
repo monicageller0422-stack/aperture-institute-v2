@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://apertureinstitute.github.io/aperture-institute-v2/sitemap.xml

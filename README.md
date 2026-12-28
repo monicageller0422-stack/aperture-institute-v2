@@ -1,11 +1,26 @@
-<div align="center">
+# APERTURE Institute (v2)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Refined academic editorial edition of the APERTURE Institute website, maintained independently from the original repository and live site.
 
-  <h1>Built with AI Studio</h2>
+## Independent GitHub Pages Deployment
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+This project is configured for standalone deployment to the `aperture-institute-v2` repository via `.github/workflows/deploy.yml`:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- Local / preview builds use `base: '/'`.
+- GitHub Pages builds set `VITE_BASE_PATH=/aperture-institute-v2/` automatically in the workflow.
+- All original page paths (`/index.html`, `/about.html`, `/programs.html`, `/programs/english.html`, `/programs/examination-preparation.html`, `/programs/professional.html`, `/learning-experience.html`, `/faqs.html`, `/contact.html`) and `?program=` inquiry links are preserved.
+- `public/404.html` preserves deep links and query parameters on GitHub Pages.
 
-</div>
+## Local Development
+
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+To test the GitHub Pages subpath build locally:
+
+```bash
+VITE_BASE_PATH=/aperture-institute-v2/ npm run build
+```
